@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="180" viewBox="0 0 920 180">
+<title>GitHub activity for the past 12 months through 2026-12-26</title>
+<g font-family="system-ui, sans-serif">
+<g transform="translate(0 2)">
+<rect width="296" height="176" rx="16" fill="#091630" fill-opacity=".96" stroke="#569EFF"/>
+<text x="20" y="36" font-size="21" font-weight="600" fill="#569EFF">GitHub stats</text>
+<text x="20" y="85" font-size="37" font-weight="700" fill="#F4F8FF">24</text>
+<text x="20" y="114" font-size="18" fill="#BCD1F0">contributions · 12 months</text>
+<text x="20" y="151" font-size="17" fill="#569EFF">3 public repos · excl. forks</text>
+</g>
+<g transform="translate(312 2)">
+<rect width="296" height="176" rx="16" fill="#091630" fill-opacity=".96" stroke="#B897FF"/>
+<text x="20" y="36" font-size="21" font-weight="600" fill="#B897FF">Top languages</text>
+<text x="20" y="85" font-size="37" font-weight="700" fill="#F4F8FF">TypeScript</text>
+<text x="20" y="114" font-size="18" fill="#BCD1F0">by code volume</text>
+<text x="20" y="151" font-size="17" fill="#B897FF">JavaScript  /  PLpgSQL</text>
+</g>
+<g transform="translate(624 2)">
+<rect width="296" height="176" rx="16" fill="#091630" fill-opacity=".96" stroke="#46DFEC"/>
+<text x="20" y="36" font-size="21" font-weight="600" fill="#46DFEC">Daily streak</text>
+<text x="20" y="85" font-size="37" font-weight="700" fill="#F4F8FF">2</text>
+<text x="20" y="114" font-size="18" fill="#BCD1F0">consecutive days</text>
+<text x="20" y="151" font-size="17" fill="#46DFEC">Best in 12 mo · 2 days</text>
+</g>
+</g></svg>
