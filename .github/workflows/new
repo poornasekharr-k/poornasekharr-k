@@ -1,13 +1,1 @@
-Improve the snake's visual appearance on the game board.
 
-- Make the entire snake clean, pure white (#FFFFFF).
-- Use a smooth, continuous, rounded body instead of disconnected square blocks.
-- Add a slightly rounded head with two small black eyes.
-- Make the tail gradually thinner for a natural snake-like appearance.
-- Add subtle shading and soft shadows for a premium look.
-- Ensure smooth movement and natural-looking turns.
-- Maintain strong contrast between the white snake and the board background.
-- Keep the design minimal, modern, and visually appealing.
-- Preserve the existing board design, game mechanics, controls, and scoring system.
-
-Implement these visual improvements directly in the existing code. Do not rebuild the game or change unrelated functionality.
