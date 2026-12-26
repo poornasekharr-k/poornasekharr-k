@@ -17,17 +17,17 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate snake animation
+      - name: Generate Blue Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: poornasekharr-k
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=8B5CF6
+            dist/github-snake.svg?color_snake=#0066FF&color_dots=#FFFFFF,#9BE9A8,#40C463,#30A14E,#216E39
+            dist/github-snake-dark.svg?color_snake=#0066FF&color_dots=#FFFFFF,#9BE9A8,#40C463,#30A14E,#216E39
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publish snake animation
+      - name: Publish Snake Animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
