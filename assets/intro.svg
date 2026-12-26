@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 165" width="920" height="165" role="img">
+<title>Poorna Sekhar · Computer Science at SRM University AP</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.55"><stop stop-color="#071529"/><stop offset="1" stop-color="#131c40"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#0055FF"/><stop offset="1" stop-color="#A270FF"/></linearGradient>
+</defs>
+<style>
+text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+@keyframes type {0%,100%{width:0} 44%,86%{width:var(--end)}}
+@keyframes show {0%,19.99%{opacity:1}20%,100%{opacity:0}}
+.row {opacity:0;animation:show 22.5s linear infinite}
+.line {overflow:hidden;animation:type 4.5s infinite}
+@media(prefers-reduced-motion:reduce){.row,.line{animation:none}.first{opacity:1}}
+</style>
+<rect width="920" height="165" rx="20" fill="url(#bg)"/>
+<path d="M36 133H884" stroke="url(#line)" stroke-width="3"/>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".7"><path d="M739 111l40 -84"/><path d="M755 111l42 -84"/><path d="M771 111l44 -84"/><path d="M787 111l46 -84"/><path d="M803 111l48 -84"/><path d="M819 111l50 -84"/><path d="M835 111l52 -84"/></g>
+<g font-size="16" fill="#64E9FC" letter-spacing="2"><text x="36" y="46">POORNA SEKHAR</text></g>
+<g class="row first" style="animation-delay:0s"><svg class="line" x="36" y="62" width="100%" height="56" style="--end:433px;animation-timing-function:steps(21,end)"><text y="38" font-size="34" font-weight="bold" fill="#488EFF">Hi, I'm Poorna Sekhar</text></svg></g>
+<g class="row " style="animation-delay:4.5s"><svg class="line" x="36" y="62" width="100%" height="56" style="--end:618px;animation-timing-function:steps(30,end)"><text y="38" font-size="34" font-weight="bold" fill="#488EFF">Computer Science Undergraduate</text></svg></g>
+<g class="row " style="animation-delay:9s"><svg class="line" x="36" y="62" width="100%" height="56" style="--end:557px;animation-timing-function:steps(27,end)"><text y="38" font-size="34" font-weight="bold" fill="#488EFF">Aspiring Software Developer</text></svg></g>
+<g class="row " style="animation-delay:13.5s"><svg class="line" x="36" y="62" width="100%" height="56" style="--end:660px;animation-timing-function:steps(32,end)"><text y="38" font-size="34" font-weight="bold" fill="#488EFF">AI &amp; Machine Learning Enthusiast</text></svg></g>
+<g class="row " style="animation-delay:18s"><svg class="line" x="36" y="62" width="100%" height="56" style="--end:660px;animation-timing-function:steps(32,end)"><text y="38" font-size="34" font-weight="bold" fill="#488EFF">Exploring Full-Stack Development</text></svg></g>
+</svg>

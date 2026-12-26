@@ -1,36 +1,56 @@
-name: Colorful Snake Animation
-
+name: Profile activity
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
-
+    timeout-minutes: 8
     steps:
-      - name: Generate Colorful Snake
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Draw the contribution calendar
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: poornasekharr-k
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-snake.svg?color_snake=#0055FF&color_dots=#FFFFFF,#00E5FF,#00E676,#FF9100,#FF0080
             dist/github-snake-dark.svg?color_snake=#0055FF&color_dots=#FFFFFF,#00E5FF,#00E676,#FF9100,#FF0080
+      - name: Read public activity from GitHub
+        run: node scripts/activity.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Publish Animation
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validate artwork before publishing
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          for name in ('github-snake', 'github-snake-dark', 'activity'):
+              path = Path('dist', name + '.svg')
+              ET.parse(path)
+              if name.startswith('github-snake'):
+                  svg = path.read_text().upper()
+                  for token in ('--CS:#0055FF', '#FFFFFF', '#00E5FF', '#00E676', '#FF9100', '#FF0080', 'INFINITE'):
+                      assert token in svg, token
+          PY
+      - name: Publish generated graphics
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,37 +1,42 @@
+<img src="./assets/intro.svg" width="100%" alt="Hi, I'm Poorna Sekhar — Computer Science undergraduate and aspiring software developer">
 
-# Kasturi Poorna Sekhar Naidu
+## About me
 
-I'm a Computer Science undergraduate at SRM University AP,
-interested in software engineering, artificial intelligence,
-and building interactive digital experiences.
+I’m a Computer Science undergraduate at **SRM University AP**. I’m interested in software engineering, AI and machine learning, especially how they can make web applications more interactive.
 
-I enjoy turning ideas into working applications, exploring
-new technologies, and understanding how software works
-behind the scenes.
+I enjoy hackathons because I get to work with other developers, try an idea and turn it into something people can use.
 
-**Currently exploring** — Machine Learning, Full-Stack
-Development and Data Structures & Algorithms.
+## Projects
 
-**Technical Stack**
+**[AquenTyra](https://github.com/poornasekharr-k/AquenTyra)** · A hydration tracker that shows how each drink moves you toward your daily goal, with activity and medication logs in the same place.
 
-- **Languages** — C, C++, Java
-- **Frontend** — React, TypeScript, Tailwind CSS
-- **Tools** — Git, GitHub, VS Code, Vercel
-- **Learning** — Python, Artificial Intelligence and Machine Learning
+**[PetePet](https://github.com/poornasekharr-k/-petepet)** · A web and mobile pet care app I’m building to help families manage multiple pets and keep their care records together.
 
-**Beyond Code**
+## Technical skills
 
-I enjoy participating in hackathons, collaborating with
-developers and experimenting with new ideas. I am always
-open to learning, meaningful collaborations and internship
-opportunities.
+**Programming languages** · C, C++ and Java
 
----
+<img src="https://skillicons.dev/icons?i=c,cpp,java&amp;theme=dark" height="42" alt="C, C++ and Java">
+
+**Frontend development** · React, TypeScript and Tailwind CSS
+
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind&amp;theme=dark" height="42" alt="React, TypeScript and Tailwind CSS">
+
+**Developer tools** · Git, GitHub, VS Code and Vercel
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&amp;theme=dark" height="42" alt="Git, GitHub, VS Code and Vercel">
+
+**Currently learning** · Python and machine learning
+
+<img src="https://skillicons.dev/icons?i=python,sklearn&amp;theme=dark" height="42" alt="Python and machine learning">
+
+## GitHub activity
+
+<img src="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/activity.svg" width="100%" alt="Public repositories, contributions, most used languages by bytes and contribution streak">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake-dark.svg">
-  <img alt="GitHub contribution snake"
-    width="100%"
-    src="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake-dark.svg">
+  <img width="100%" alt="Electric blue snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake.svg">
 </picture>
+
+<img src="./assets/wave.svg" width="100%" alt="">
