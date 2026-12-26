@@ -34,6 +34,14 @@ I enjoy hackathons because I get to work with other developers, try an idea and 
 
 <img src="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/activity.svg" width="100%" alt="Public repositories, contributions, most used languages by bytes and contribution streak">
 
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/poornasekharnaidukasturi/"><img src="./assets/linkedin.svg" width="29%" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:poornasekharnaidukasturi@gmail.com"><img src="./assets/gmail.svg" width="29%" alt="Gmail"></a>&nbsp;
+  <a href="https://www.instagram.com/poornasekharr/"><img src="./assets/instagram.svg" width="29%" alt="Instagram"></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake-dark.svg">
   <img width="100%" alt="Electric blue snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/poornasekharr-k/poornasekharr-k/output/github-snake.svg">
